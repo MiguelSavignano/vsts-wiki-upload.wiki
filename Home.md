@@ -1,4 +1,5 @@
 > **[vsts-wiki-upload](README.md)**
+Typescript
 
 [Globals](globals.md) /
 
