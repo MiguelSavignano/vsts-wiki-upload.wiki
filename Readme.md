@@ -1,3 +1,1 @@
-New file
-New file
-New file
+Typescript file
