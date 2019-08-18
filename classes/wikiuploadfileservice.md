@@ -1,6 +1,6 @@
-> **[vsts-wiki-upload](../README.md)**
+**[vsts-wiki-upload](../README.md)**
 
-[Globals](../globals.md) / [WikiUploadFileService](wikiuploadfileservice.md) /
+[Globals](../globals.md) › [WikiUploadFileService](wikiuploadfileservice.md)
 
 # Class: WikiUploadFileService
 
@@ -45,7 +45,7 @@
 
 \+ **new WikiUploadFileService**(`__namedParameters`: object): *[WikiUploadFileService](wikiuploadfileservice.md)*
 
-*Defined in [index.ts:13](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L13)*
+*Defined in [index.ts:13](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L13)*
 
 **Parameters:**
 
@@ -67,7 +67,7 @@ Name | Type | Default |
 
 • **absolutePath**: *string*
 
-*Defined in [index.ts:10](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L10)*
+*Defined in [index.ts:10](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L10)*
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 • **client**: *`AxiosInstance`*
 
-*Defined in [index.ts:12](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L12)*
+*Defined in [index.ts:12](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L12)*
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 • **filePath**: *string*
 
-*Defined in [index.ts:9](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L9)*
+*Defined in [index.ts:9](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L9)*
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 • **wikiId**? : *string*
 
-*Defined in [index.ts:11](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L11)*
+*Defined in [index.ts:11](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L11)*
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 • **wikiService**: *[WikiApiService](wikiapiservice.md)*
 
-*Defined in [index.ts:13](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L13)*
+*Defined in [index.ts:13](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L13)*
 
 ## Methods
 
@@ -107,7 +107,7 @@ ___
 
 ▸ **createFile**(`__namedParameters`: object): *`Promise<void>`*
 
-*Defined in [index.ts:148](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L148)*
+*Defined in [index.ts:148](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L148)*
 
 **Parameters:**
 
@@ -126,7 +126,7 @@ ___
 
 ▸ **createFolder**(`wikiPath`: any): *`Promise<AxiosResponse<any>>`*
 
-*Defined in [index.ts:130](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L130)*
+*Defined in [index.ts:130](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L130)*
 
 **Parameters:**
 
@@ -142,7 +142,7 @@ ___
 
 ▸ **createSubfolders**(`subfolders`: any): *`Promise<void>`*
 
-*Defined in [index.ts:83](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L83)*
+*Defined in [index.ts:83](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L83)*
 
 **Parameters:**
 
@@ -158,7 +158,7 @@ ___
 
 ▸ **getAbsolutePath**(`filePath`: any): *string*
 
-*Defined in [index.ts:180](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L180)*
+*Defined in [index.ts:180](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L180)*
 
 **Parameters:**
 
@@ -174,7 +174,7 @@ ___
 
 ▸ **getPageVersion**(`wikiPath`: string): *`Promise<any>`*
 
-*Defined in [index.ts:161](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L161)*
+*Defined in [index.ts:161](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L161)*
 
 **Parameters:**
 
@@ -190,7 +190,7 @@ ___
 
 ▸ **getSubfoldersForFile**(`filePath`: string): *any[]*
 
-*Defined in [index.ts:106](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L106)*
+*Defined in [index.ts:106](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L106)*
 
 **Parameters:**
 
@@ -206,7 +206,7 @@ ___
 
 ▸ **getSubfoldersForFolder**(`filePath`: string): *any*
 
-*Defined in [index.ts:122](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L122)*
+*Defined in [index.ts:122](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L122)*
 
 **Parameters:**
 
@@ -222,7 +222,7 @@ ___
 
 ▸ **getwikiPath**(`filePath`: any): *any*
 
-*Defined in [index.ts:176](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L176)*
+*Defined in [index.ts:176](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L176)*
 
 **Parameters:**
 
@@ -238,7 +238,7 @@ ___
 
 ▸ **listFolderItems**(`folderPath`: any): *any[]*
 
-*Defined in [index.ts:93](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L93)*
+*Defined in [index.ts:93](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L93)*
 
 **Parameters:**
 
@@ -254,7 +254,7 @@ ___
 
 ▸ **run**(): *`Promise<void>`*
 
-*Defined in [index.ts:33](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L33)*
+*Defined in [index.ts:33](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L33)*
 
 **Returns:** *`Promise<void>`*
 
@@ -264,7 +264,7 @@ ___
 
 ▸ **setWikiMasterId**(): *`Promise<string>`*
 
-*Defined in [index.ts:168](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L168)*
+*Defined in [index.ts:168](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L168)*
 
 **Returns:** *`Promise<string>`*
 
@@ -274,7 +274,7 @@ ___
 
 ▸ **updateFile**(`__namedParameters`: object): *`Promise<void>`*
 
-*Defined in [index.ts:138](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L138)*
+*Defined in [index.ts:138](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L138)*
 
 **Parameters:**
 
@@ -294,7 +294,7 @@ ___
 
 ▸ **uploadFolder**(`folderPath`: any): *`Promise<void>`*
 
-*Defined in [index.ts:42](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L42)*
+*Defined in [index.ts:42](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L42)*
 
 **Parameters:**
 
@@ -310,7 +310,7 @@ ___
 
 ▸ **uploadSingleFile**(`filePath`: any): *`Promise<unknown>`*
 
-*Defined in [index.ts:57](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/index.ts#L57)*
+*Defined in [index.ts:57](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/index.ts#L57)*
 
 **Parameters:**
 

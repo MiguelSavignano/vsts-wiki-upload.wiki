@@ -1,6 +1,6 @@
-> **[vsts-wiki-upload](../README.md)**
+**[vsts-wiki-upload](../README.md)**
 
-[Globals](../globals.md) / [WikiApiService](wikiapiservice.md) /
+[Globals](../globals.md) › [WikiApiService](wikiapiservice.md)
 
 # Class: WikiApiService
 
@@ -31,7 +31,7 @@
 
 \+ **new WikiApiService**(`client`: `AxiosInstance`): *[WikiApiService](wikiapiservice.md)*
 
-*Defined in [WikiApiService.ts:4](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/WikiApiService.ts#L4)*
+*Defined in [WikiApiService.ts:4](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/WikiApiService.ts#L4)*
 
 **Parameters:**
 
@@ -47,7 +47,7 @@ Name | Type |
 
 • **client**: *`AxiosInstance`*
 
-*Defined in [WikiApiService.ts:5](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/WikiApiService.ts#L5)*
+*Defined in [WikiApiService.ts:5](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/WikiApiService.ts#L5)*
 
 ## Methods
 
@@ -55,7 +55,7 @@ Name | Type |
 
 ▸ **create**(`wikiId`: string, `data`: object, `params`: object): *`AxiosPromise<any>`*
 
-*Defined in [WikiApiService.ts:7](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/WikiApiService.ts#L7)*
+*Defined in [WikiApiService.ts:7](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/WikiApiService.ts#L7)*
 
 **Parameters:**
 
@@ -81,7 +81,7 @@ ___
 
 ▸ **get**(`wikiId`: string, `params`: object): *`AxiosPromise<any>`*
 
-*Defined in [WikiApiService.ts:43](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/WikiApiService.ts#L43)*
+*Defined in [WikiApiService.ts:43](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/WikiApiService.ts#L43)*
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ ___
 
 ▸ **list**(): *`AxiosPromise<any>`*
 
-*Defined in [WikiApiService.ts:39](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/WikiApiService.ts#L39)*
+*Defined in [WikiApiService.ts:39](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/WikiApiService.ts#L39)*
 
 **Returns:** *`AxiosPromise<any>`*
 
@@ -111,7 +111,7 @@ ___
 
 ▸ **update**(`wikiId`: string, `versionEtag`: string, `data`: object, `params`: object): *`AxiosPromise<any>`*
 
-*Defined in [WikiApiService.ts:21](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/5389f5e/src/WikiApiService.ts#L21)*
+*Defined in [WikiApiService.ts:21](https://github.com/MiguelSavignano/vsts-wiki-upload/blob/d818d55/src/WikiApiService.ts#L21)*
 
 **Parameters:**
 
